@@ -4,5 +4,5 @@
 | ||  __/>  <| |_ / / 
  \__\___/_/\_\\__/___|
                       
-text-mining example datasets. http://tiny.cc/textz
+text-mining example datasets. https://github.com/aiez/textz
 "raw abstracts in, features out."
